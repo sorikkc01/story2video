@@ -26,6 +26,14 @@ AviUtl2 で開いたまま「立ち絵を大きく」「この台詞を短く」
 - 第4回 後編 開いたまま直す：https://www.nicovideo.jp/watch/sm47079731
 - 第5回 公開する：https://www.nicovideo.jp/watch/sm47079740
 
+番外編（5本）では、下の「作品の例」の「風と石碑のうた」を例に、物語の動画の作り方を紹介しています。
+
+- 番外編 第1回 物語を台本にする：https://www.nicovideo.jp/watch/sm47165248
+- 番外編 第2回 声を選び、芝居をつける：https://www.nicovideo.jp/watch/sm47165266
+- 番外編 第3回 見せ方を決める（演出と絵）：https://www.nicovideo.jp/watch/sm47165273
+- 番外編 第4回 音をつけて、外に出す：https://www.nicovideo.jp/watch/sm47165279
+- 番外編 第5回 仕組みを育てる：https://www.nicovideo.jp/watch/sm47165285
+
 シリーズ：https://www.nicovideo.jp/series/586112
 
 ## ダウンロードと始め方
